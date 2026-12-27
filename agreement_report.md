@@ -42,6 +42,49 @@ Every batch sits between 72% and 92% agreement and between 0.63 and 0.90 kappa, 
 
 ---
 
+## Pairwise confusion tables (after rule R1)
+
+Rows = the first inspector's label, columns = the second's; counts only, patches both inspectors
+labelled. Rule R1 has already moved A's batches 7-8 labels, so the tables are not distorted by the
+shift. Before R1 the A-C table is scattered over all 25 cells (kappa 0.538).
+
+**A vs B** - n=300, kappa 0.798
+
+| A \ B | ok | hole | stain | broken_end | slub |
+| --- | --- | --- | --- | --- | --- |
+| ok | 108 | 5 | 5 | 2 | 3 |
+| hole | 2 | 38 | 4 | 1 | 0 |
+| stain | 7 | 2 | 51 | 0 | 1 |
+| broken_end | 1 | 1 | 0 | 30 | 2 |
+| slub | 2 | 2 | 2 | 3 | 28 |
+
+**A vs C** - n=298, kappa 0.850
+
+| A \ C | ok | hole | stain | broken_end | slub |
+| --- | --- | --- | --- | --- | --- |
+| ok | 102 | 0 | 4 | 0 | 0 |
+| hole | 1 | 41 | 4 | 0 | 0 |
+| stain | 15 | 2 | 42 | 0 | 0 |
+| broken_end | 0 | 0 | 0 | 40 | 3 |
+| slub | 0 | 0 | 0 | 5 | 39 |
+
+**B vs C** - n=150, kappa 0.744
+
+| B \ C | ok | hole | stain | broken_end | slub |
+| --- | --- | --- | --- | --- | --- |
+| ok | 51 | 0 | 0 | 1 | 1 |
+| hole | 4 | 20 | 2 | 1 | 2 |
+| stain | 8 | 0 | 16 | 0 | 2 |
+| broken_end | 1 | 1 | 0 | 19 | 1 |
+| slub | 2 | 0 | 1 | 2 | 15 |
+
+**What the tables say.** The biggest off-diagonal cell in every table is `stain` against `ok`:
+A stain / C ok 15, B stain / C ok 8, A stain / B ok 7 - the faint-stain boundary (problem 2).
+Next is `slub` against `broken_end`: A slub / C broken_end 5 and A broken_end / C slub 3
+(problem 3). The rest are scattered single counts - ordinary disagreement.
+
+---
+
 ## Problem 1 - PROCESS: A's paper sheets for batches 7 and 8 were typed one row out
 
 **What it is.** Batches 7 and 8 are the two batches A recorded on a paper sheet (100 labels,
