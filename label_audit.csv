@@ -1,0 +1,158 @@
+image_id,labels_given,house_rule_label,model_suggestion,model_confidence,final_label,action,reason
+patch_0005,A=stain;B=ok;C=,stain,ok,0.039,ok,relabelled,"no stain visible at 4x contrast, flat cloth"
+patch_0006,A=broken_end;B=slub;C=,broken_end,slub,0.0,slub,relabelled,"bright horizontal streak across the middle, no vertical line (B said slub)"
+patch_0007,A=stain;B=stain;C=,stain,slub,0.215,stain,kept,soft grey blob upper centre - stain stands
+patch_0011,A=hole;B=hole;C=,hole,hole,0.567,hole,kept,dark ragged blob - hole stands
+patch_0013,A=slub;B=slub;C=,slub,slub,0.609,slub,kept,bright horizontal streak - slub stands
+patch_0016,A=ok;B=ok;C=,ok,ok,0.875,,removed,"blank frame: mean 4.0, std 2.6 - not a picture of cloth"
+patch_0026,A=ok;B=ok;C=,ok,ok,0.646,ok,kept,clean cloth - ok stands
+patch_0027,A=stain;B=ok;C=,stain,ok,0.065,ok,relabelled,"no stain visible at 4x contrast, flat cloth"
+patch_0028,A=stain;B=stain;C=,stain,ok,0.279,stain,kept,soft grey blob upper left - stain stands
+patch_0049,A=ok;B=ok;C=,ok,ok,0.825,,removed,pixel-identical to gold_018 in the gold set - removed from training
+patch_0050,A=ok;B=ok;C=,ok,ok,0.543,ok,kept,clean cloth - ok stands
+patch_0053,A=stain;B=stain;C=,stain,ok,0.243,stain,kept,soft grey blob bottom - stain stands
+patch_0056,A=ok;B=stain;C=,ok,stain,0.01,stain,relabelled,soft grey blob right of centre (B said stain)
+patch_0066,A=slub;B=ok;C=,slub,ok,0.298,slub,kept,faint bright horizontal streak - slub stands
+patch_0075,A=broken_end;B=broken_end;C=,broken_end,broken_end,0.696,broken_end,kept,thin vertical line - broken_end stands
+patch_0091,A=stain;B=stain;C=,stain,stain,0.557,stain,kept,soft grey blob - stain stands
+patch_0092,A=ok;B=ok;C=,ok,broken_end,0.406,ok,kept,"flat cloth, no line - ok stands"
+patch_0102,A=ok;B=ok;C=,ok,ok,0.954,,removed,"blank frame: mean 4.0, std 2.6 - not a picture of cloth"
+patch_0128,A=slub;B=broken_end;C=,slub,broken_end,0.017,broken_end,relabelled,thin dark vertical line across the patch (B said broken_end)
+patch_0133,A=hole;B=hole;C=,hole,hole,0.588,hole,kept,small dark ragged blob - hole stands
+patch_0134,A=stain;B=ok;C=,stain,ok,0.036,ok,relabelled,"no stain visible at 4x contrast, flat cloth"
+patch_0140,A=ok;B=ok;C=,ok,ok,0.548,ok,kept,clean cloth - ok stands
+patch_0142,A=broken_end;B=broken_end;C=,broken_end,ok,0.387,broken_end,kept,faint thin vertical line near the right edge - broken_end stands
+patch_0145,A=ok;B=hole;C=,ok,ok,0.891,,removed,pixel-identical to gold_019 in the gold set - removed from training
+patch_0146,A=ok;B=ok;C=,ok,ok,0.977,,removed,pixel-identical to gold_052 in the gold set - removed from training
+patch_0158,A=ok;B=ok;C=ok,ok,ok,0.872,,removed,"blank frame: mean 4.0, std 2.6 - not a picture of cloth"
+patch_0161,A=ok;B=ok;C=ok,ok,ok,0.537,ok,kept,clean cloth - ok stands
+patch_0162,A=stain;B=ok;C=ok,ok,stain,0.101,stain,relabelled,"soft grey smudge centre, 15 below the plane"
+patch_0174,A=hole;B=stain;C=ok,hole,stain,0.003,stain,relabelled,"soft grey blob, no black core - hole needs a very dark centre"
+patch_0181,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.438,broken_end,kept,clear thin vertical line - broken_end stands
+patch_0193,A=slub;B=slub;C=slub,slub,slub,0.65,slub,kept,bright horizontal streak - slub stands
+patch_0221,A=stain;B=hole;C=ok,stain,ok,0.021,ok,relabelled,"no stain visible at 4x contrast, flat cloth; the stain label came from A winning a tie"
+patch_0223,A=stain;B=stain;C=ok,stain,ok,0.336,stain,kept,soft grey blob centre - stain stands
+patch_0233,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.708,broken_end,kept,thin vertical line - broken_end stands
+patch_0235,A=stain;B=ok;C=ok,ok,stain,0.027,stain,relabelled,"soft grey blob centre-right, 22 below the plane"
+patch_0240,A=stain;B=stain;C=ok,stain,ok,0.306,stain,kept,soft grey blob upper right - stain stands
+patch_0242,A=stain;B=stain;C=ok,stain,broken_end,0.062,stain,kept,soft grey blob centre-right - stain stands
+patch_0244,A=stain;B=stain;C=ok,stain,stain,0.699,stain,kept,soft grey blob - stain stands
+patch_0255,A=slub;B=slub;C=slub,slub,ok,0.043,slub,kept,faint bright horizontal streak at centre - slub stands
+patch_0261,A=hole;B=hole;C=hole,hole,hole,0.995,,removed,pixel-identical to gold_053 in the gold set - removed from training
+patch_0270,A=ok;B=ok;C=ok,ok,ok,0.539,ok,kept,clean cloth - ok stands
+patch_0275,A=hole;B=stain;C=stain,stain,hole,0.012,hole,relabelled,"black ragged blob 11x9 px, 58 below the plane"
+patch_0277,A=ok;B=stain;C=ok,ok,ok,0.637,ok,kept,clean cloth - ok stands
+patch_0285,A=ok;B=ok;C=ok,ok,ok,0.976,,removed,pixel-identical to gold_077 in the gold set - removed from training
+patch_0288,A=stain;B=stain;C=ok,stain,ok,0.484,stain,kept,soft grey blob bottom-left - stain stands
+patch_0295,A=ok;B=ok;C=ok,ok,ok,0.692,ok,kept,clean cloth - ok stands
+patch_0301,A=;B=;C=slub,stain,slub,0.985,slub,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0302,A=stain;B=;C=stain,ok,stain,0.968,stain,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0303,A=ok;B=;C=stain,ok,ok,0.94,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0304,A=ok;B=;C=stain,ok,ok,0.934,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0305,A=ok;B=;C=ok,stain,ok,0.96,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0306,A=stain;B=;C=stain,broken_end,stain,0.919,stain,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0307,A=broken_end;B=;C=broken_end,ok,broken_end,0.943,broken_end,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0308,A=ok;B=;C=ok,ok,ok,0.983,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0309,A=ok;B=;C=ok,stain,ok,0.806,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0310,A=stain;B=;C=stain,stain,stain,0.811,stain,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0311,A=stain;B=;C=stain,broken_end,stain,0.978,stain,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0312,A=broken_end;B=;C=broken_end,ok,broken_end,0.973,broken_end,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0313,A=ok;B=;C=ok,hole,ok,0.953,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0314,A=hole;B=;C=hole,broken_end,hole,0.92,hole,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0315,A=broken_end;B=;C=broken_end,broken_end,broken_end,0.842,broken_end,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0316,A=broken_end;B=;C=broken_end,stain,broken_end,0.994,broken_end,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0317,A=stain;B=;C=stain,ok,stain,0.948,stain,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0318,A=ok;B=;C=ok,slub,ok,0.787,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0319,A=slub;B=;C=slub,hole,slub,0.994,slub,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0320,A=hole;B=;C=hole,slub,hole,0.996,hole,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0321,A=slub;B=;C=slub,ok,slub,0.918,slub,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0322,A=ok;B=;C=ok,ok,ok,0.972,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0323,A=ok;B=;C=ok,hole,ok,0.881,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0324,A=hole;B=;C=hole,hole,hole,0.9,hole,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0325,A=hole;B=;C=hole,ok,hole,0.974,hole,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0326,A=ok;B=;C=ok,stain,ok,0.864,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0327,A=stain;B=;C=stain,ok,stain,0.963,stain,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0328,A=ok;B=;C=ok,stain,ok,0.933,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0329,A=stain;B=;C=stain,ok,stain,0.994,stain,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0330,A=ok;B=;C=ok,ok,ok,0.962,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0331,A=ok;B=;C=ok,ok,ok,0.949,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0332,A=ok;B=;C=ok,broken_end,ok,0.979,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0333,A=broken_end;B=;C=broken_end,ok,broken_end,0.999,broken_end,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0334,A=ok;B=;C=ok,hole,ok,0.923,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0335,A=hole;B=;C=hole,stain,hole,0.976,hole,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0336,A=stain;B=;C=ok,stain,ok,0.076,ok,relabelled,"no stain visible at 4x contrast, flat cloth"
+patch_0337,A=stain;B=;C=stain,slub,stain,0.623,stain,kept,soft grey blob - stain stands
+patch_0338,A=slub;B=;C=broken_end,stain,slub,0.989,slub,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0339,A=stain;B=;C=stain,broken_end,stain,0.995,stain,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0340,A=broken_end;B=;C=broken_end,hole,ok,0.082,broken_end,kept,faint thin vertical line - broken_end stands
+patch_0341,A=hole;B=;C=hole,broken_end,hole,0.992,hole,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0342,A=broken_end;B=;C=broken_end,stain,broken_end,0.995,broken_end,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0343,A=stain;B=;C=stain,stain,stain,0.992,stain,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0344,A=stain;B=;C=stain,stain,stain,0.882,stain,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0345,A=stain;B=;C=stain,ok,stain,0.993,stain,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0346,A=ok;B=;C=ok,ok,ok,0.933,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0347,A=ok;B=;C=ok,ok,ok,0.863,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0348,A=ok;B=;C=ok,broken_end,ok,0.958,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0349,A=broken_end;B=;C=broken_end,ok,broken_end,0.875,broken_end,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0350,A=ok;B=;C=ok,ok,ok,0.932,ok,relabelled,rule R1: A paper sheet for batch 7 typed one row out; A label moved down one row
+patch_0351,A=;B=;C=ok,broken_end,ok,0.971,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0352,A=broken_end;B=;C=broken_end,hole,broken_end,0.716,broken_end,kept,thin vertical line - broken_end stands
+patch_0353,A=hole;B=;C=hole,slub,hole,0.873,hole,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0354,A=slub;B=;C=slub,ok,slub,0.988,slub,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0355,A=ok;B=;C=ok,slub,ok,0.953,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0356,A=slub;B=;C=slub,ok,slub,0.815,slub,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0357,A=ok;B=;C=ok,stain,ok,0.84,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0358,A=stain;B=;C=stain,stain,stain,0.968,stain,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0359,A=stain;B=;C=ok,stain,stain,0.479,stain,kept,soft grey blob - stain stands
+patch_0360,A=stain;B=;C=ok,broken_end,ok,0.09,ok,relabelled,"no stain visible at 4x contrast, flat cloth"
+patch_0361,A=broken_end;B=;C=broken_end,slub,broken_end,0.936,broken_end,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0362,A=slub;B=;C=slub,stain,ok,0.052,slub,kept,bright horizontal streak upper left - slub stands
+patch_0363,A=stain;B=;C=ok,broken_end,ok,0.159,stain,kept,soft grey blob upper right - stain stands
+patch_0364,A=broken_end;B=;C=slub,ok,slub,0.0,slub,relabelled,"short bright horizontal streak, no vertical line (C said slub)"
+patch_0365,A=ok;B=;C=ok,ok,ok,0.919,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0366,A=ok;B=;C=ok,stain,ok,0.868,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0367,A=stain;B=;C=stain,broken_end,stain,0.993,stain,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0368,A=broken_end;B=;C=broken_end,slub,broken_end,0.979,broken_end,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0369,A=slub;B=;C=slub,ok,slub,0.98,slub,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0370,A=ok;B=;C=ok,broken_end,ok,0.99,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0371,A=broken_end;B=;C=broken_end,hole,ok,0.205,broken_end,kept,faint thin vertical line - broken_end stands
+patch_0372,A=hole;B=;C=hole,ok,hole,0.985,hole,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0373,A=ok;B=;C=ok,broken_end,ok,0.972,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0374,A=broken_end;B=;C=broken_end,stain,broken_end,0.96,broken_end,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0375,A=stain;B=;C=stain,hole,stain,0.97,stain,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0376,A=hole;B=;C=hole,broken_end,hole,0.758,hole,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0377,A=broken_end;B=;C=broken_end,hole,broken_end,0.914,broken_end,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0378,A=hole;B=;C=hole,slub,hole,0.865,hole,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0379,A=slub;B=;C=slub,stain,slub,0.999,slub,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0380,A=stain;B=;C=stain,stain,stain,0.94,stain,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0381,A=stain;B=;C=ok,ok,ok,0.23,stain,kept,soft grey blob bottom centre - stain stands
+patch_0382,A=ok;B=;C=ok,slub,ok,0.913,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0383,A=slub;B=;C=slub,stain,slub,0.957,slub,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0384,A=stain;B=;C=stain,ok,stain,0.995,stain,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0385,A=ok;B=;C=ok,ok,ok,0.931,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0386,A=ok;B=;C=ok,hole,ok,0.923,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0387,A=hole;B=;C=hole,stain,hole,0.966,hole,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0388,A=stain;B=;C=stain,slub,stain,0.99,stain,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0389,A=slub;B=;C=slub,hole,slub,0.932,slub,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0390,A=hole;B=;C=hole,slub,hole,0.893,hole,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0391,A=slub;B=;C=slub,hole,ok,0.269,slub,kept,bright horizontal streak - slub stands
+patch_0392,A=hole;B=;C=hole,slub,hole,0.989,hole,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0393,A=slub;B=;C=slub,ok,slub,0.759,slub,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0394,A=ok;B=;C=ok,ok,ok,0.866,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0395,A=ok;B=;C=ok,stain,ok,0.909,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0396,A=stain;B=;C=stain,slub,stain,0.999,stain,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0397,A=slub;B=;C=slub,ok,slub,0.866,slub,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0398,A=ok;B=;C=ok,hole,ok,0.976,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0399,A=hole;B=;C=stain,ok,hole,0.737,hole,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0400,A=ok;B=;C=ok,ok,ok,0.962,ok,relabelled,rule R1: A paper sheet for batch 8 typed one row out; A label moved down one row
+patch_0404,A=slub;B=;C=broken_end,slub,broken_end,0.073,broken_end,relabelled,thin dark vertical line (C said broken_end)
+patch_0407,A=slub;B=;C=slub,slub,slub,0.728,slub,kept,bright horizontal streak - slub stands
+patch_0428,A=slub;B=;C=slub,slub,ok,0.046,slub,kept,faint bright horizontal streak - slub stands
+patch_0431,A=stain;B=;C=hole,stain,hole,0.001,hole,relabelled,"black ragged blob 13x9 px, 67 below the plane (C said hole)"
+patch_0436,A=broken_end;B=;C=broken_end,broken_end,broken_end,0.679,broken_end,kept,thin vertical line - broken_end stands
+patch_0439,A=broken_end;B=;C=broken_end,broken_end,broken_end,0.649,broken_end,kept,thin vertical line - broken_end stands
+patch_0442,A=ok;B=;C=ok,ok,ok,0.64,ok,kept,clean cloth - ok stands
+patch_0446,A=stain;B=;C=stain,stain,stain,0.984,,removed,pixel-identical to gold_096 in the gold set - removed from training
+patch_0447,A=broken_end;B=;C=broken_end,broken_end,broken_end,0.647,broken_end,kept,thin vertical line - broken_end stands
+patch_0448,A=slub;B=;C=slub,slub,slub,0.589,slub,kept,bright horizontal streak - slub stands
+patch_0450,A=ok;B=;C=ok,ok,ok,0.651,ok,kept,clean cloth - ok stands
