@@ -40,7 +40,7 @@ After rule R1: 84.4% unanimous; kappa A-C 0.850. Full evidence in `agreement_rep
 | file | what it is |
 | --- | --- |
 | `label_quality_audit.ipynb` | the whole audit, saved with outputs visible |
-| `agreement_report.md` | kappa per inspector pair, per batch, and each problem with its evidence |
+| `agreement_report.md` | kappa per inspector pair, per batch, pairwise confusion tables (A-B, A-C, B-C), and each problem with its evidence |
 | `label_audit.csv` | one row per patch reviewed or removed (157 rows): labels given, house rule, model suggestion and confidence, final label, action, reason |
 | `clean_labels.csv` | `image_id`, `final_label` for the 441 training patches kept |
 | `flagged_contact_sheet.png` | the 60 lowest-ranked patches with the given label and the model's suggestion |
@@ -56,3 +56,9 @@ In Google Colab: upload `torodo-ai-machine-learning-task-3.zip`, uncomment the t
 lines in the setup cell, run all. Locally: run it from the kit folder (it needs `annotations.csv`,
 `gold_labels.csv`, `images/`, `patch_features.py`). The 570 kit patches are not committed - the
 repo holds the audit outputs and the 11 guide images only.
+
+## History
+
+- `8fbec84` - Task 3: Label Quality Audit and Clean-Up (first submission)
+- `e076086` - add the pairwise confusion tables (A-B, A-C, B-C) after rule R1
+- last commit - README: point to the confusion tables and record the history
