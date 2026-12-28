@@ -197,6 +197,30 @@ none inside gold.
 
 ---
 
+## Per-inspector accuracy against the gold set
+
+The only training patches with a trusted label are the 6 that also appear in the gold set (found
+by pixel hash, problem 5). Each inspector's label on those patches against the gold label:
+
+| training patch | gold patch | gold label | A | B | C |
+| --- | --- | --- | --- | --- | --- |
+| patch_0049 | gold_018 | ok | ok | ok | - |
+| patch_0145 | gold_019 | ok | ok | **hole** (wrong) | - |
+| patch_0146 | gold_052 | ok | ok | ok | - |
+| patch_0261 | gold_053 | hole | hole | hole | hole |
+| patch_0285 | gold_077 | ok | ok | ok | ok |
+| patch_0446 | gold_096 | stain | stain | - | stain |
+
+| inspector | gold patches labelled | correct | percent |
+| --- | --- | --- | --- |
+| A | 6 | 6 | 100% |
+| B | 5 | 4 | 80% |
+| C | 3 | 3 | 100% |
+
+14 judgements, 13 correct. The one miss is B calling patch_0145 `hole` where gold says `ok`.
+6 patches are too few to rank the inspectors; the fuller check is the majority comparison
+above (A 94.2%, B 87.0%, C 91.9%).
+
 ## What changed, and what it was worth
 
 | | before | after |
